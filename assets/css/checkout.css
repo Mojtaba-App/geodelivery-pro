@@ -1,0 +1,227 @@
+/**
+ * Checkout map styles — GeoDelivery Pro (Milestone 2).
+ * Teal operational UI, mobile-first, RTL-friendly.
+ */
+
+.gdp-checkout-map {
+	--gdp-c-accent: #0d7a6f;
+	--gdp-c-accent-soft: #d8f0ec;
+	--gdp-c-border: #d5e2de;
+	--gdp-c-ink: #0f2a24;
+	--gdp-c-muted: #5a6f69;
+	--gdp-c-ok: #1b7f4a;
+	--gdp-c-err: #b42318;
+	--gdp-c-radius: 10px;
+	margin: 1.25rem 0 1.75rem;
+	padding: 1rem 1.1rem 1.15rem;
+	border: 1px solid var(--gdp-c-border);
+	border-radius: var(--gdp-c-radius);
+	background:
+		linear-gradient(180deg, #f7fbfa 0%, #ffffff 40%);
+	color: var(--gdp-c-ink);
+}
+
+.gdp-checkout-map.is-confirmed {
+	border-color: #8fd0b0;
+	box-shadow: 0 0 0 1px rgba(27, 127, 74, 0.12);
+}
+
+.gdp-checkout-map__title {
+	margin: 0 0 0.35rem;
+	font-size: 1.05rem;
+	font-weight: 650;
+	line-height: 1.3;
+}
+
+.gdp-checkout-map__hint {
+	margin: 0 0 0.85rem;
+	font-size: 0.9rem;
+	color: var(--gdp-c-muted);
+}
+
+.gdp-checkout-map__search {
+	position: relative;
+	margin-bottom: 0.75rem;
+}
+
+.gdp-checkout-map__search-input {
+	width: 100%;
+	max-width: 100%;
+	box-sizing: border-box;
+	padding: 0.65rem 0.85rem;
+	border: 1px solid var(--gdp-c-border);
+	border-radius: 8px;
+	font-size: 0.95rem;
+}
+
+.gdp-checkout-map__search-input:focus {
+	outline: 2px solid var(--gdp-c-accent-soft);
+	border-color: var(--gdp-c-accent);
+}
+
+.gdp-checkout-map__results {
+	position: absolute;
+	z-index: 1200;
+	left: 0;
+	right: 0;
+	top: calc(100% + 4px);
+	margin: 0;
+	padding: 0.35rem 0;
+	list-style: none;
+	background: #fff;
+	border: 1px solid var(--gdp-c-border);
+	border-radius: 8px;
+	box-shadow: 0 8px 24px rgba(15, 42, 36, 0.12);
+	max-height: 220px;
+	overflow: auto;
+}
+
+.gdp-checkout-map__results button {
+	display: block;
+	width: 100%;
+	padding: 0.55rem 0.85rem;
+	border: 0;
+	background: transparent;
+	text-align: inherit;
+	font-size: 0.875rem;
+	color: var(--gdp-c-ink);
+	cursor: pointer;
+}
+
+.gdp-checkout-map__results button:hover,
+.gdp-checkout-map__results button:focus {
+	background: var(--gdp-c-accent-soft);
+	outline: none;
+}
+
+.gdp-checkout-map__canvas {
+	width: 100%;
+	min-height: 240px;
+	height: var(--gdp-map-height, 320px);
+	border-radius: var(--gdp-c-radius);
+	overflow: hidden;
+	border: 1px solid var(--gdp-c-border);
+	background: #e8f3f0;
+	isolation: isolate;
+	position: relative;
+	z-index: 0;
+}
+
+.gdp-checkout-map__canvas.leaflet-container,
+.gdp-checkout-map__canvas .leaflet-container {
+	width: 100%;
+	height: 100%;
+	min-height: 240px;
+	font: inherit;
+	z-index: 0;
+}
+
+.gdp-map-fail {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 200px;
+	height: 100%;
+	padding: 1rem;
+	text-align: center;
+	color: #b42318;
+	background: #fcebea;
+	font-size: 0.9rem;
+	font-weight: 600;
+	line-height: 1.45;
+}
+
+.gdp-checkout-map[dir="rtl"] {
+	text-align: right;
+}
+
+.gdp-checkout-map[dir="ltr"] {
+	text-align: left;
+}
+
+.gdp-checkout-map__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-top: 0.85rem;
+}
+
+.gdp-checkout-map__btn {
+	appearance: none;
+	border: 1px solid var(--gdp-c-accent);
+	background: var(--gdp-c-accent);
+	color: #fff;
+	padding: 0.6rem 1rem;
+	border-radius: 8px;
+	font-size: 0.875rem;
+	font-weight: 600;
+	cursor: pointer;
+	line-height: 1.2;
+	transition: background 0.15s ease, color 0.15s ease;
+}
+
+.gdp-checkout-map__btn:hover {
+	background: #0a635a;
+	border-color: #0a635a;
+}
+
+.gdp-checkout-map__btn--ghost {
+	background: transparent;
+	color: var(--gdp-c-accent);
+}
+
+.gdp-checkout-map__btn--ghost:hover {
+	background: var(--gdp-c-accent-soft);
+	color: #0a635a;
+}
+
+.gdp-checkout-map__status {
+	margin: 0.65rem 0 0;
+	min-height: 1.25em;
+	font-size: 0.875rem;
+	color: var(--gdp-c-muted);
+}
+
+.gdp-checkout-map__status.is-error {
+	color: var(--gdp-c-err);
+}
+
+.gdp-checkout-map__status.is-ok {
+	color: var(--gdp-c-ok);
+	font-weight: 600;
+}
+
+.gdp-checkout-map__status.is-loading {
+	color: var(--gdp-c-accent);
+}
+
+.gdp-checkout-map__status.is-info {
+	color: var(--gdp-c-muted);
+}
+
+.gdp-order-location {
+	margin-top: 1.5rem;
+}
+
+.gdp-order-location__coords {
+	display: inline-block;
+	margin-top: 0.35rem;
+	font-size: 0.9em;
+	opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+	.gdp-checkout-map {
+		padding: 0.85rem;
+		margin-inline: 0;
+	}
+
+	.gdp-checkout-map__actions {
+		flex-direction: column;
+	}
+
+	.gdp-checkout-map__btn {
+		width: 100%;
+		text-align: center;
+	}
+}

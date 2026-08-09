@@ -1,0 +1,38 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+wp-config.php
+
+# Dependencies / build
+/node_modules/
+/vendor/
+composer.lock
+npm-debug.log*
+yarn-error.log*
+
+# Test / coverage
+/coverage/
+.phpunit.result.cache
+.phpcs-cache
+
+# Archives
+*.zip
+*.tar.gz
+
+# Cursor / agent local
+.cursor/
+agent-transcripts/

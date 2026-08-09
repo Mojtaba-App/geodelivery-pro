@@ -1,0 +1,109 @@
+/* Blocks checkout map panel */
+.gdp-blocks-map {
+	margin: 1rem 0 1.25rem;
+	padding: 1rem;
+	border: 1px solid #d5e2de;
+	border-radius: 12px;
+	background: #f7fbfa;
+}
+
+.gdp-blocks-map__title {
+	margin: 0 0 0.65rem;
+	font-size: 1.05rem;
+	color: #0f2a24;
+}
+
+.gdp-blocks-map__canvas {
+	height: 280px;
+	width: 100%;
+	border-radius: 10px;
+	border: 1px solid #d5e2de;
+	overflow: hidden;
+	isolation: isolate;
+	position: relative;
+	z-index: 0;
+	background: #e8f3f0;
+}
+
+.gdp-blocks-map__canvas.leaflet-container {
+	width: 100%;
+	height: 100%;
+	z-index: 0;
+}
+
+.gdp-blocks-map .gdp-map-fail {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 200px;
+	height: 100%;
+	padding: 1rem;
+	text-align: center;
+	color: #b42318;
+	background: #fcebea;
+	font-weight: 600;
+}
+
+.gdp-blocks-map[dir="rtl"] {
+	text-align: right;
+}
+
+.gdp-blocks-map[dir="ltr"] {
+	text-align: left;
+}
+
+.gdp-blocks-map__status {
+	min-height: 1.25em;
+	margin: 0.55rem 0 0;
+	font-size: 0.9rem;
+	color: #5a6f69;
+}
+
+.gdp-blocks-map__status.is-ok {
+	color: #1b7f4a;
+	font-weight: 600;
+}
+
+.gdp-blocks-map__status.is-error {
+	color: #b42318;
+	font-weight: 600;
+}
+
+.gdp-blocks-map__status.is-loading {
+	color: #0d7a6f;
+}
+
+.gdp-blocks-map__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.45rem;
+	margin-top: 0.75rem;
+}
+
+.gdp-blocks-map__btn {
+	appearance: none;
+	border: 1px solid #0d7a6f;
+	background: #fff;
+	color: #0d7a6f;
+	border-radius: 8px;
+	padding: 0.5rem 0.85rem;
+	font-weight: 650;
+	font-size: 0.88rem;
+	cursor: pointer;
+}
+
+.gdp-blocks-map__btn--primary {
+	background: #0d7a6f;
+	color: #fff;
+}
+
+.gdp-blocks-map.is-confirmed .gdp-blocks-map__canvas {
+	outline: 2px solid #1b7f4a;
+}
+
+@media (max-width: 600px) {
+	.gdp-blocks-map__btn {
+		flex: 1 1 auto;
+		text-align: center;
+	}
+}

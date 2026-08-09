@@ -1,0 +1,746 @@
+# Persian (fa_IR) translation for GeoDelivery Pro
+msgid ""
+msgstr ""
+"Project-Id-Version: GeoDelivery Pro 1.4.0\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: geodelivery-pro\n"
+
+msgid "1. Store / warehouse location"
+msgstr "۱. موقعیت فروشگاه / انبار"
+
+msgid "2. Map services"
+msgstr "۲. سرویس‌های نقشه"
+
+msgid "3. Shipping calculation"
+msgstr "۳. محاسبه ارسال"
+
+msgid "4. Delivery zones"
+msgstr "۴. محدوده‌های ارسال"
+
+msgid "5. Checkout map"
+msgstr "۵. نقشه تسویه‌حساب"
+
+msgid "Activate GeoDelivery Pro features"
+msgstr "فعال‌سازی قابلیت‌های GeoDelivery Pro"
+
+msgid "Add GeoDelivery Pro shipping method to a WooCommerce shipping zone"
+msgstr "متد GeoDelivery Pro را به منطقه ارسال ووکامرس اضافه کنید"
+
+msgid "Add GeoDelivery Pro to a WooCommerce shipping zone"
+msgstr "افزودن GeoDelivery Pro به یک منطقه ارسال ووکامرس"
+
+msgid "Add shipping method"
+msgstr "افزودن روش ارسال"
+
+msgid "Address"
+msgstr "آدرس"
+
+msgid "Address:"
+msgstr "آدرس:"
+
+msgid "All AJAX/REST endpoints use nonces and capability checks. API keys are never exposed to the storefront."
+msgstr "همه endpointهای AJAX/REST از nonce و قابلیت استفاده می‌کنند. کلید API هرگز به فروشگاه فرانت نمی‌رود."
+
+msgid "Architecture"
+msgstr "معماری"
+
+msgid "Are you sure?"
+msgstr "مطمئن هستید؟"
+
+msgid "Attention"
+msgstr "توجه"
+
+msgid "Auto"
+msgstr "خودکار"
+
+msgid "Back to Help"
+msgstr "بازگشت به راهنما"
+
+msgid "Base fee"
+msgstr "هزینه پایه"
+
+msgid "Blocks (not supported yet)"
+msgstr "Blocks (هنوز پشتیبانی نمی‌شود)"
+
+msgid "Blocks checkout detected — switch to classic for the map"
+msgstr "تسویه Blocks شناسایی شد — برای نقشه به کلاسیک تغییر دهید"
+
+msgid "Cache geocoding and routing responses"
+msgstr "کش پاسخ‌های geocode و مسیریابی"
+
+msgid "Check"
+msgstr "بررسی"
+
+msgid "Check System Status setup checklist"
+msgstr "بررسی چک‌لیست راه‌اندازی در وضعیت سیستم"
+
+msgid "Checkout"
+msgstr "تسویه‌حساب"
+
+msgid "Checkout map"
+msgstr "نقشه تسویه‌حساب"
+
+msgid "Checkout map and location shipping require Classic Checkout. Your store is using the WooCommerce Blocks checkout."
+msgstr "نقشه تسویه و ارسال موقعیتی به Classic Checkout نیاز دارند. فروشگاه شما از Blocks استفاده می‌کند."
+
+msgid "Checkout map enabled"
+msgstr "نقشه تسویه فعال است"
+
+msgid "Checkout settings"
+msgstr "تنظیمات تسویه‌حساب"
+
+msgid "Checkout type"
+msgstr "نوع تسویه‌حساب"
+
+msgid "Choose file"
+msgstr "انتخاب فایل"
+
+msgid "Choose how fees are calculated, then attach the method to a WooCommerce shipping zone."
+msgstr "نحوه محاسبه هزینه را انتخاب کنید، سپس متد را به منطقه ارسال ووکامرس وصل کنید."
+
+msgid "Classic (supported)"
+msgstr "کلاسیک (پشتیبانی می‌شود)"
+
+msgid "Classic checkout is active (supported)"
+msgstr "تسویه کلاسیک فعال است (پشتیبانی می‌شود)"
+
+msgid "Click the map to pin your warehouse. Drag the marker to fine-tune."
+msgstr "روی نقشه کلیک کنید تا انبار را پین کنید. برای تنظیم دقیق marker را بکشید."
+
+msgid "Click the map to set warehouse coordinates."
+msgstr "برای مختصات انبار روی نقشه کلیک کنید."
+
+msgid "Completed"
+msgstr "انجام شده"
+
+msgid "Coordinates:"
+msgstr "مختصات:"
+
+msgid "Could not save warehouses."
+msgstr "ذخیره انبارها ممکن نشد."
+
+msgid "Could not save zones."
+msgstr "ذخیره محدوده‌ها ممکن نشد."
+
+msgid "Courier"
+msgstr "پیک"
+
+msgid "Courier Routes"
+msgstr "مسیرهای پیک"
+
+msgid "Courier link TTL (seconds)"
+msgstr "TTL لینک پیک (ثانیه)"
+
+msgid "Courier link lifetime for shared delivery routes (GeoDelivery → Courier)."
+msgstr "عمر لینک پیک برای مسیرهای مشترک (GeoDelivery ← پیک)."
+
+msgid "Courier routes"
+msgstr "مسیر پیک"
+
+msgid "Customers pick a pin, then Confirm. Server re-checks radius and forbidden zones."
+msgstr "مشتری پین را انتخاب و تأیید می‌کند. سرور شعاع و محدوده‌های ممنوعه را دوباره چک می‌کند."
+
+msgid "Dark"
+msgstr "تیره"
+
+msgid "Debug logging"
+msgstr "ثبت اشکال‌زدایی"
+
+msgid "Default map center latitude"
+msgstr "عرض جغرافیایی مرکز پیش‌فرض نقشه"
+
+msgid "Default map center longitude"
+msgstr "طول جغرافیایی مرکز پیش‌فرض نقشه"
+
+msgid "Default zoom"
+msgstr "زوم پیش‌فرض"
+
+msgid "Delete data on uninstall"
+msgstr "حذف داده هنگام حذف افزونه"
+
+msgid "Delete this warehouse?"
+msgstr "این انبار حذف شود؟"
+
+msgid "Delete this zone? This cannot be undone from the map until you save."
+msgstr "این محدوده حذف شود؟ تا ذخیره، از نقشه قابل برگشت نیست."
+
+msgid "Delivery Zones"
+msgstr "محدوده‌های ارسال"
+
+msgid "Delivery location (GeoDelivery Pro)"
+msgstr "موقعیت تحویل (GeoDelivery Pro)"
+
+msgid "Delivery zones"
+msgstr "محدوده‌های ارسال"
+
+msgid "Developer guide"
+msgstr "راهنمای توسعه‌دهنده"
+
+msgid "Developers"
+msgstr "توسعه‌دهندگان"
+
+msgid "Documentation"
+msgstr "مستندات"
+
+msgid "Done"
+msgstr "انجام شد"
+
+msgid "Download export"
+msgstr "دانلود خروجی"
+
+msgid "Download settings, zones, and warehouses as JSON. Courier tokens are never exported."
+msgstr "تنظیمات، محدوده‌ها و انبارها را به‌صورت JSON دانلود کنید. توکن پیک هرگز صادر نمی‌شود."
+
+msgid "Draw a polygon or circle before adding the zone."
+msgstr "قبل از افزودن محدوده، چندضلعی یا دایره بکشید."
+
+msgid "Edit checkout page"
+msgstr "ویرایش صفحه تسویه"
+
+msgid "Edit the Checkout page"
+msgstr "ویرایش صفحه Checkout"
+
+msgid "Enable cache"
+msgstr "فعال‌سازی کش"
+
+msgid "Enable checkout map"
+msgstr "فعال‌سازی نقشه تسویه"
+
+msgid "Enable delivery zones"
+msgstr "فعال‌سازی محدوده‌های ارسال"
+
+msgid "Enable geofencing now. Draw free / surcharge / forbidden polygons on the Zones page after the wizard."
+msgstr "ژئوفنس را الان فعال کنید. بعد از ویزارد چندضلعی رایگان/اضافه/ممنوعه را در صفحه محدوده‌ها بکشید."
+
+msgid "Enable plugin"
+msgstr "فعال‌سازی پلاگین"
+
+msgid "Enable the plugin and choose global behaviour."
+msgstr "پلاگین را فعال کنید و رفتار کلی را انتخاب کنید."
+
+msgid "Environment checks for GeoDelivery Pro"
+msgstr "بررسی‌های محیطی برای GeoDelivery Pro"
+
+msgid "Export"
+msgstr "خروجی"
+
+msgid "Export/Import settings, zones, and warehouses (JSON)."
+msgstr "خروجی/ورودی تنظیمات، محدوده‌ها و انبارها (JSON)."
+
+msgid "Fallback fee"
+msgstr "هزینه جایگزین"
+
+msgid "Fee per km"
+msgstr "هزینه هر کیلومتر"
+
+msgid "Finish setup"
+msgstr "پایان راه‌اندازی"
+
+msgid "Finish setup, then place a test order on classic checkout to confirm the map."
+msgstr "راه‌اندازی را تمام کنید، سپس روی تسویه کلاسیک یک سفارش آزمایشی بزنید."
+
+msgid "Fixed"
+msgstr "ثابت"
+
+msgid "Flush cache"
+msgstr "خالی کردن کش"
+
+msgid "Flush geocode/routing cache after changing endpoints."
+msgstr "پس از تغییر endpointها کش geocode/routing را خالی کنید."
+
+msgid "Flush rewrite rules"
+msgstr "بازنشانی قوانین بازنویسی"
+
+msgid "Flush rewrites from Tools if courier links 404"
+msgstr "اگر لینک پیک ۴۰۴ شد از Tools قوانین rewrite را flush کنید"
+
+msgid "Forbidden"
+msgstr "غیرمجاز"
+
+msgid "Force LTR"
+msgstr "اجبار چپ‌به‌راست"
+
+msgid "Force RTL"
+msgstr "اجبار راست‌به‌چپ"
+
+msgid "Free shipping"
+msgstr "ارسال رایگان"
+
+msgid "Free shipping cart minimum"
+msgstr "حداقل سبد برای ارسال رایگان"
+
+msgid "General"
+msgstr "عمومی"
+
+msgid "GeoDelivery"
+msgstr "جیودلیوری"
+
+msgid "GeoDelivery Pro"
+msgstr "جیودلیوری پرو"
+
+msgid "GeoDelivery Pro is almost ready. Complete the setup wizard to configure your warehouse, map, and shipping."
+msgstr "GeoDelivery Pro تقریباً آماده است. ویزارد را برای انبار، نقشه و ارسال کامل کنید."
+
+msgid "GeoDelivery Pro is already added to a WooCommerce shipping zone."
+msgstr "GeoDelivery Pro از قبل به یک منطقه ارسال اضافه شده است."
+
+msgid "GeoDelivery Pro is not in any shipping zone yet."
+msgstr "GeoDelivery Pro هنوز در هیچ منطقه ارسالی نیست."
+
+msgid "GeoDelivery Pro:"
+msgstr "GeoDelivery Pro:"
+
+msgid "GeoDelivery method in a WC shipping zone"
+msgstr "متد GeoDelivery در منطقه ارسال WC"
+
+msgid "GeoDelivery sections"
+msgstr "بخش‌های جیودلیوری"
+
+msgid "Geocode cache TTL (seconds)"
+msgstr "TTL کش geocode (ثانیه)"
+
+msgid "Geocoder endpoint"
+msgstr "آدرس geocoder"
+
+msgid "Geocoder user agent"
+msgstr "User-Agent geocoder"
+
+msgid "Getting started"
+msgstr "شروع کار"
+
+msgid "Guides, troubleshooting, and packaged documentation"
+msgstr "راهنماها، عیب‌یابی و مستندات همراه"
+
+msgid "HTTPS / SSL"
+msgstr "HTTPS / SSL"
+
+msgid "Haversine"
+msgstr "هاورساین"
+
+msgid "Help"
+msgstr "راهنما"
+
+msgid "Help & Docs"
+msgstr "راهنما و مستندات"
+
+msgid "Help sections"
+msgstr "بخش‌های راهنما"
+
+msgid "Hybrid + zones"
+msgstr "ترکیبی + محدوده"
+
+msgid "If location is required, place-order is blocked until confirmed."
+msgstr "اگر موقعیت اجباری باشد، ثبت سفارش تا تأیید مسدود است."
+
+msgid "If the link 404s: Tools → Flush rewrite rules."
+msgstr "اگر لینک ۴۰۴ شد: ابزارها → Flush rewrite rules."
+
+msgid "Import"
+msgstr "ورود"
+
+msgid "Import / export, cache, and rewrite maintenance"
+msgstr "ورود/خروج، کش و نگهداری rewrite"
+
+msgid "Import JSON"
+msgstr "ورود JSON"
+
+msgid "Import completed."
+msgstr "ورود با موفقیت انجام شد."
+
+msgid "Installation"
+msgstr "نصب"
+
+msgid "Invalid import file."
+msgstr "فایل ورودی نامعتبر است."
+
+msgid "Invalid nonce"
+msgstr "نشست امنیتی نامعتبر"
+
+msgid "Invalid payload"
+msgstr "داده نامعتبر"
+
+msgid "JSON support"
+msgstr "پشتیبانی JSON"
+
+msgid "Kilometers"
+msgstr "کیلومتر"
+
+msgid "Latitude"
+msgstr "عرض جغرافیایی"
+
+msgid "Leaflet CDN"
+msgstr "CDN لیفلت"
+
+msgid "Light"
+msgstr "روشن"
+
+msgid "Link copied."
+msgstr "لینک کپی شد."
+
+msgid "Location required at checkout"
+msgstr "موقعیت در تسویه اجباری است"
+
+msgid "Longitude"
+msgstr "طول جغرافیایی"
+
+msgid "Main warehouse"
+msgstr "انبار اصلی"
+
+msgid "Map"
+msgstr "نقشه"
+
+msgid "Map height (px)"
+msgstr "ارتفاع نقشه (پیکسل)"
+
+msgid "Map services"
+msgstr "سرویس‌های نقشه"
+
+msgid "Map-based delivery for WooCommerce"
+msgstr "ارسال مبتنی بر نقشه برای ووکامرس"
+
+msgid "Marker moved — coordinates updated."
+msgstr "نشانگر جابه‌جا شد — مختصات به‌روز شد."
+
+msgid "Mask phone on courier page"
+msgstr "ماسک تلفن در صفحه پیک"
+
+msgid "Maximum fee"
+msgstr "حداکثر هزینه"
+
+msgid "Measurement unit"
+msgstr "واحد اندازه‌گیری"
+
+msgid "Miles"
+msgstr "مایل"
+
+msgid "Minimal"
+msgstr "مینیمال"
+
+msgid "Minimum fee"
+msgstr "حداقل هزینه"
+
+msgid "Mode"
+msgstr "حالت"
+
+msgid "Modern"
+msgstr "مدرن"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Needs attention"
+msgstr "نیاز به توجه"
+
+msgid "New warehouse"
+msgstr "انبار جدید"
+
+msgid "No map location was saved for this order."
+msgstr "موقعیت نقشه برای این سفارش ذخیره نشده است."
+
+msgid "Normal / allowed"
+msgstr "عادی / مجاز"
+
+msgid "OK"
+msgstr "سالم"
+
+msgid "OSRM"
+msgstr "OSRM"
+
+msgid "OSRM endpoint"
+msgstr "آدرس OSRM"
+
+msgid "Open Courier planner"
+msgstr "باز کردن برنامه‌ریز پیک"
+
+msgid "Open Developer guide"
+msgstr "باز کردن راهنمای توسعه‌دهنده"
+
+msgid "Open Tools"
+msgstr "باز کردن ابزارها"
+
+msgid "Open Warehouses"
+msgstr "باز کردن انبارها"
+
+msgid "Open WooCommerce shipping zones"
+msgstr "باز کردن مناطق ارسال ووکامرس"
+
+msgid "Open Zones editor"
+msgstr "باز کردن ویرایشگر محدوده‌ها"
+
+msgid "Open shipping zones"
+msgstr "باز کردن مناطق ارسال"
+
+msgid "Open zones"
+msgstr "باز کردن مناطق"
+
+msgid "OpenStreetMap tiles by default. Use a self-hosted Nominatim endpoint for production geocoding."
+msgstr "کاشی‌های OpenStreetMap به‌صورت پیش‌فرض. برای geocode تولیدی از Nominatim خودمیزبان استفاده کنید."
+
+msgid "Optimization failed."
+msgstr "بهینه‌سازی ناموفق بود."
+
+msgid "PHP"
+msgstr "PHP"
+
+msgid "PHP version"
+msgstr "نسخه PHP"
+
+msgid "Packaged documentation"
+msgstr "مستندات همراه پلاگین"
+
+msgid "Pending"
+msgstr "در انتظار"
+
+msgid "Performance"
+msgstr "عملکرد"
+
+msgid "Pin your main warehouse on the map. Coordinates update automatically."
+msgstr "انبار اصلی را روی نقشه پین کنید. مختصات خودکار به‌روز می‌شود."
+
+msgid "Place a test order on Classic Checkout (Blocks is not supported yet)."
+msgstr "یک سفارش آزمایشی روی تسویه کلاسیک ثبت کنید (Blocks هنوز پشتیبانی نمی‌شود)."
+
+msgid "Please choose a JSON file."
+msgstr "لطفاً یک فایل JSON انتخاب کنید."
+
+msgid "Plugin cache cleared."
+msgstr "کش پلاگین پاک شد."
+
+msgid "Plugin enabled"
+msgstr "پلاگین فعال است"
+
+msgid "Plugin version"
+msgstr "نسخه پلاگین"
+
+msgid "Prefer GeoDelivery → Warehouses for multi-branch setup. Values here stay in sync with the first enabled warehouse."
+msgstr "برای چندشعبه از GeoDelivery ← انبارها استفاده کنید. این مقادیر با اولین انبار فعال همگام می‌مانند."
+
+msgid "Primary warehouse (legacy)"
+msgstr "انبار اصلی (قدیمی)"
+
+msgid "RTL mode"
+msgstr "حالت راست‌به‌چپ"
+
+msgid "Release checklist"
+msgstr "چک‌لیست انتشار"
+
+msgid "Replace the Checkout block with the classic shortcode [woocommerce_checkout]."
+msgstr "بلوک Checkout را با شورت‌کد کلاسیک [woocommerce_checkout] جایگزین کنید."
+
+msgid "Require customers to confirm a map location"
+msgstr "مشتری باید موقعیت نقشه را تأیید کند"
+
+msgid "Require location confirmation"
+msgstr "اجبار تأیید موقعیت"
+
+msgid "Require zone match"
+msgstr "اجبار قرارگیری داخل محدوده"
+
+msgid "Requires Classic Checkout. Use Help → Getting started if you see a Blocks warning."
+msgstr "به تسویه کلاسیک نیاز دارد. اگر هشدار Blocks دیدید به راهنما → شروع کار بروید."
+
+msgid "Response cache enabled"
+msgstr "کش پاسخ فعال"
+
+msgid "Rewrite rules flushed. Courier links should work now."
+msgstr "قوانین rewrite بازنشانی شد. لینک‌های پیک باید کار کنند."
+
+msgid "Route ready."
+msgstr "مسیر آماده است."
+
+msgid "Router endpoint"
+msgstr "آدرس روتر"
+
+msgid "Routing"
+msgstr "مسیریابی"
+
+msgid "Routing cache TTL (seconds)"
+msgstr "TTL کش مسیریابی (ثانیه)"
+
+msgid "Run the Setup Wizard"
+msgstr "اجرای ویزارد راه‌اندازی"
+
+msgid "Save & continue"
+msgstr "ذخیره و ادامه"
+
+msgid "Save changes"
+msgstr "ذخیره تغییرات"
+
+msgid "Security"
+msgstr "امنیت"
+
+msgid "Select at least one order."
+msgstr "حداقل یک سفارش انتخاب کنید."
+
+msgid "Select at least two orders with map locations."
+msgstr "حداقل دو سفارش دارای موقعیت نقشه انتخاب کنید."
+
+msgid "Select or draw a zone."
+msgstr "یک محدوده انتخاب یا رسم کنید."
+
+msgid "Select orders with map locations → Optimize → copy the secure link."
+msgstr "سفارش‌های دارای نقشه را انتخاب کنید → بهینه‌سازی → کپی لینک امن."
+
+msgid "Selected orders have no map locations."
+msgstr "سفارش‌های انتخاب‌شده موقعیت نقشه ندارند."
+
+msgid "Service radius (km)"
+msgstr "شعاع سرویس (کیلومتر)"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Settings saved."
+msgstr "تنظیمات ذخیره شد."
+
+msgid "Settings tabs"
+msgstr "زبانه‌های تنظیمات"
+
+msgid "Setup"
+msgstr "راه‌اندازی"
+
+msgid "Setup Wizard"
+msgstr "ویزارد راه‌اندازی"
+
+msgid "Setup checklist"
+msgstr "چک‌لیست راه‌اندازی"
+
+msgid "Setup complete. Place a test order on classic checkout to verify the map and shipping rates."
+msgstr "راه‌اندازی کامل شد. یک سفارش آزمایشی روی تسویه کلاسیک بزنید تا نقشه و نرخ ارسال را بررسی کنید."
+
+msgid "Setup saved, but GeoDelivery Pro is not in a WooCommerce shipping zone yet."
+msgstr "تنظیمات ذخیره شد، اما GeoDelivery Pro هنوز در هیچ منطقه ارسال ووکامرس نیست."
+
+msgid "Setup wizard"
+msgstr "ویزارد راه‌اندازی"
+
+msgid "Setup wizard completed"
+msgstr "ویزارد راه‌اندازی کامل شده"
+
+msgid "Shipping Rules"
+msgstr "قوانین ارسال"
+
+msgid "Shipping method"
+msgstr "روش ارسال"
+
+msgid "Shipping mode"
+msgstr "حالت ارسال"
+
+msgid "Show partially hidden phone numbers on the public courier link (tap-to-call still works)."
+msgstr "شماره تلفن را در لینک عمومی پیک نیمه‌پنهان نشان بده (تماس با ضربه همچنان کار می‌کند)."
+
+msgid "Skip wizard"
+msgstr "رد کردن ویزارد"
+
+msgid "Something went wrong. Please try again."
+msgstr "مشکلی پیش آمد. دوباره تلاش کنید."
+
+msgid "Start setup"
+msgstr "شروع راه‌اندازی"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Store location"
+msgstr "موقعیت فروشگاه"
+
+msgid "Store manager guide"
+msgstr "راهنمای مدیر فروشگاه"
+
+msgid "Surcharge"
+msgstr "هزینه اضافه"
+
+msgid "System Status"
+msgstr "وضعیت سیستم"
+
+msgid "System Status shows environment checks and the setup checklist."
+msgstr "وضعیت سیستم بررسی محیط و چک‌لیست راه‌اندازی را نشان می‌دهد."
+
+msgid "Test checkout map on mobile"
+msgstr "نقشه تسویه را روی موبایل تست کنید"
+
+msgid "Text domain:"
+msgstr "دامنه متن:"
+
+msgid "The public page shows a route map, stop list, and OSM/Google/Waze links."
+msgstr "صفحه عمومی نقشه مسیر، لیست توقف و لینک OSM/Google/Waze را نشان می‌دهد."
+
+msgid "Tile URL"
+msgstr "آدرس کاشی نقشه"
+
+msgid "Tile attribution"
+msgstr "انتساب کاشی"
+
+msgid "Todo"
+msgstr "باقی‌مانده"
+
+msgid "Tools"
+msgstr "ابزارها"
+
+msgid "Tools & status"
+msgstr "ابزارها و وضعیت"
+
+msgid "Translations live in"
+msgstr "ترجمه‌ها در این مسیر هستند"
+
+msgid "UI theme"
+msgstr "تم رابط"
+
+msgid "Warehouse"
+msgstr "انبار"
+
+msgid "Warehouse coordinates set"
+msgstr "مختصات انبار تنظیم شده"
+
+msgid "Warehouse map"
+msgstr "نقشه انبار"
+
+msgid "Warehouse pin updated."
+msgstr "پین انبار به‌روز شد."
+
+msgid "Warehouse:"
+msgstr "انبار:"
+
+msgid "Warehouses"
+msgstr "انبارها"
+
+msgid "Warehouses saved."
+msgstr "انبارها ذخیره شدند."
+
+msgid "Wizard steps"
+msgstr "مراحل ویزارد"
+
+msgid "WooCommerce"
+msgstr "ووکامرس"
+
+msgid "WooCommerce active"
+msgstr "ووکامرس فعال"
+
+msgid "WooCommerce must be installed and active."
+msgstr "ووکامرس باید نصب و فعال باشد."
+
+msgid "WordPress"
+msgstr "وردپرس"
+
+msgid "WordPress version"
+msgstr "نسخه وردپرس"
+
+msgid "You do not have permission to manage GeoDelivery Pro."
+msgstr "اجازه مدیریت GeoDelivery Pro را ندارید."
+
+msgid "Zones"
+msgstr "محدوده‌ها"
+
+msgid "Zones saved."
+msgstr "محدوده‌ها ذخیره شدند."
+
+msgid "cURL available"
+msgstr "cURL در دسترس"
+
+msgid "pin warehouse, fees, zones, checkout options."
+msgstr "پین انبار، هزینه، محدوده‌ها و گزینه‌های تسویه."
+

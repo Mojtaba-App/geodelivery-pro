@@ -1,0 +1,1608 @@
+# Copyright (C) GeoDelivery Pro
+# This file is distributed under the same license as the GeoDelivery Pro package.
+msgid ""
+msgstr ""
+"Project-Id-Version: GeoDelivery Pro 1.3.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-07 11:56+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: geodelivery-pro\n"
+
+#: templates/admin-zones.php
+msgid "%d zone"
+msgid_plural "%d zones"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/courier-route.php
+msgid "%d توقف"
+msgid_plural "%d توقف"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/shipping/class-shipping-method.php
+msgid "%s — رایگان"
+msgstr ""
+
+#: includes/shipping/class-shipping-calculator.php
+msgid "(%s km)"
+msgstr ""
+
+#: includes/shipping/class-shipping-calculator.php
+msgid "(%s mi)"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "1. Store / warehouse location"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "2. Map services"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "3. Shipping calculation"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "4. Delivery zones"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "5. Checkout map"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Activate GeoDelivery Pro features"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Add GeoDelivery Pro shipping method to a WooCommerce shipping zone"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Add GeoDelivery Pro to a WooCommerce shipping zone"
+msgstr ""
+
+#: includes/admin/class-admin-onboarding.php
+msgid "Add shipping method"
+msgstr ""
+
+#: templates/admin-warehouses.php
+msgid "Add warehouse"
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-warehouses.php
+#: templates/admin-onboarding.php
+msgid "Address"
+msgstr ""
+
+#: templates/admin-order-location.php
+msgid "Address:"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "All AJAX/REST endpoints use nonces and capability checks. API keys are never exposed to the storefront."
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Apply to selected shape"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Apply zone rules (manage under GeoDelivery → Zones)"
+msgstr ""
+
+#: includes/admin/class-admin-help-page.php
+msgid "Architecture"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "Are you sure?"
+msgstr ""
+
+#: templates/admin-status.php
+#: templates/admin-onboarding.php
+msgid "Attention"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Attribution"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Auto (follow locale)"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Back to Help"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Base URL without trailing path. Example: https://router.project-osrm.org"
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-onboarding.php
+msgid "Base fee"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Blocks (not supported yet)"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Blocks checkout detected — switch to classic for the map"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Cache geocoding and routing responses"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Calculation mode"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Check"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Check System Status setup checklist"
+msgstr ""
+
+#: templates/admin-settings.php
+#: includes/admin/class-admin-settings-page.php
+msgid "Checkout"
+msgstr ""
+
+#: templates/admin-help.php
+#: templates/admin-onboarding.php
+msgid "Checkout map"
+msgstr ""
+
+#: includes/admin/class-admin-blocks-notice.php
+msgid "Checkout map and location shipping require Classic Checkout. Your store is using the WooCommerce Blocks checkout."
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Checkout map enabled"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Checkout map options (map UI arrives in Milestone 2)."
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Checkout message"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Checkout settings"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Checkout type"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Choose how fees are calculated, then attach the method to a WooCommerce shipping zone."
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Classic (supported)"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Classic checkout is active (supported)"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "Click the map to pin your warehouse. Drag the marker to fine-tune."
+msgstr ""
+
+#: templates/admin-warehouses.php
+msgid "Click the map to set or move the selected warehouse marker."
+msgstr ""
+
+#: includes/admin/class-admin-warehouses-page.php
+msgid "Click the map to set warehouse coordinates."
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Completed"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Coordinates are converted automatically: plugin uses lat,lng; OSRM requests use lng,lat."
+msgstr ""
+
+#: templates/admin-order-location.php
+msgid "Coordinates:"
+msgstr ""
+
+#: templates/admin-courier.php
+msgid "Copy link"
+msgstr ""
+
+#: includes/admin/class-admin-warehouses-page.php
+msgid "Could not save warehouses."
+msgstr ""
+
+#: includes/admin/class-admin-zones-page.php
+msgid "Could not save zones."
+msgstr ""
+
+#: templates/partials/admin-nav.php
+#: includes/admin/class-admin-courier-page.php
+msgid "Courier"
+msgstr ""
+
+#: templates/admin-courier.php
+#: includes/admin/class-admin-courier-page.php
+msgid "Courier Routes"
+msgstr ""
+
+#: templates/admin-courier.php
+msgid "Courier link"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Courier link TTL (seconds)"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Courier link lifetime for shared delivery routes (GeoDelivery → Courier)."
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Courier routes"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Custom OSRM-compatible endpoint"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Customer must be inside an allowed zone (also implied by Zones-only mode)"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Customer must confirm a map location before placing order"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Customers pick a pin, then Confirm. Server re-checks radius and forbidden zones."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Dark"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Debug logging"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Default latitude"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Default longitude"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Default map center, zoom and tile layer."
+msgstr ""
+
+#: templates/admin-courier.php
+msgid "Default warehouse"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Default zoom"
+msgstr ""
+
+#: templates/admin-warehouses.php
+msgid "Delete"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Delete all plugin data when uninstalling"
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Delete selected"
+msgstr ""
+
+#: includes/admin/class-admin-warehouses-page.php
+msgid "Delete this warehouse?"
+msgstr ""
+
+#: includes/admin/class-admin-zones-page.php
+msgid "Delete this zone? This cannot be undone from the map until you save."
+msgstr ""
+
+#: templates/admin-zones.php
+#: includes/admin/class-admin-zones-page.php
+msgid "Delivery Zones"
+msgstr ""
+
+#: templates/admin-order-location.php
+msgid "Delivery location (GeoDelivery Pro)"
+msgstr ""
+
+#: templates/admin-status.php
+#: templates/admin-onboarding.php
+msgid "Delivery zones"
+msgstr ""
+
+#: includes/admin/class-admin-help-page.php
+msgid "Developer guide"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Developers"
+msgstr ""
+
+#: includes/class-plugin.php
+msgid "Documentation"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Done"
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Download export"
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Download settings, zones, and warehouses as JSON. Courier tokens are never exported."
+msgstr ""
+
+#: includes/admin/class-admin-zones-page.php
+msgid "Draw a polygon or circle before adding the zone."
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Draw polygons or circles. Green = free, yellow = surcharge, red = forbidden, blue = normal."
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Edit checkout page"
+msgstr ""
+
+#: includes/admin/class-admin-blocks-notice.php
+msgid "Edit the Checkout page"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Enable cache"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Enable checkout location map"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Enable delivery zones"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Enable geofence zones"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Enable geofencing now. Draw free / surcharge / forbidden polygons on the Zones page after the wizard."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Enable plugin"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Enable the plugin and choose global behaviour."
+msgstr ""
+
+#: templates/admin-warehouses.php
+#: templates/admin-zones.php
+msgid "Enabled"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Environment checks for GeoDelivery Pro"
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Export"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Export/Import settings, zones, and warehouses (JSON)."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Fallback fee"
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-onboarding.php
+msgid "Fee per km"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Fees used by the GeoDelivery Pro WooCommerce shipping method (add it under WooCommerce → Settings → Shipping → Shipping zones)."
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Finish setup"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Finish setup, then place a test order on classic checkout to confirm the map."
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Fixed"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Fixed fee"
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Flush geocode/routing cache"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Flush geocode/routing cache after changing endpoints."
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Flush rewrite rules"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Flush rewrites from Tools if courier links 404"
+msgstr ""
+
+#: templates/admin-zones.php
+#: includes/class-security.php
+#: includes/admin/class-admin-courier-page.php
+#: includes/admin/class-admin-zones-page.php
+#: includes/admin/class-admin-warehouses-page.php
+msgid "Forbidden"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Force LTR"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Force RTL"
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Free"
+msgstr ""
+
+#: templates/admin-zones.php
+#: includes/admin/class-admin-zones-page.php
+msgid "Free shipping"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Free shipping cart minimum (0 = off)"
+msgstr ""
+
+#: templates/admin-settings.php
+#: includes/admin/class-admin-settings-page.php
+msgid "General"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php
+msgid "GeoDelivery"
+msgstr ""
+
+#: templates/admin-settings.php
+#: includes/shipping/class-shipping-method.php
+#: includes/admin/class-admin-menu.php
+msgid "GeoDelivery Pro"
+msgstr ""
+
+#: includes/admin/class-admin-onboarding.php
+msgid "GeoDelivery Pro is almost ready. Complete the setup wizard to configure your warehouse, map, and shipping."
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "GeoDelivery Pro is already added to a WooCommerce shipping zone."
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "GeoDelivery Pro is not in any shipping zone yet."
+msgstr ""
+
+#: geodelivery-pro.php
+#: includes/admin/class-admin-blocks-notice.php
+msgid "GeoDelivery Pro:"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "GeoDelivery method in a WC shipping zone"
+msgstr ""
+
+#: templates/partials/admin-nav.php
+msgid "GeoDelivery sections"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Geocode cache TTL (seconds)"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Geocoder endpoint"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Getting started"
+msgstr ""
+
+#: templates/admin-order-location.php
+msgid "Google Maps"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Guides, troubleshooting, and packaged documentation"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "HTTPS / SSL"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Haversine"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Haversine (straight-line)"
+msgstr ""
+
+#: includes/class-plugin.php
+msgid "Help"
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-help.php
+#: templates/partials/admin-nav.php
+#: includes/admin/class-admin-help-page.php
+msgid "Help & Docs"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Help sections"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Hooks: geodelivery_pro_init, geodelivery_pro_sanitize_settings, geodelivery_pro_shipping_calculate"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Hybrid (distance + zones)"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Hybrid + zones"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "If location is required, place-order is blocked until confirmed."
+msgstr ""
+
+#: templates/admin-help.php
+msgid "If the link 404s: Tools → Flush rewrite rules."
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Import"
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Import / export, cache, and rewrite maintenance"
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Import JSON"
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Import a previously exported JSON file. Existing settings will be overwritten."
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Import completed."
+msgstr ""
+
+#: includes/admin/class-admin-help-page.php
+msgid "Installation"
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Invalid import file."
+msgstr ""
+
+#: includes/admin/class-admin-courier-page.php
+#: includes/admin/class-admin-zones-page.php
+#: includes/admin/class-admin-warehouses-page.php
+msgid "Invalid nonce"
+msgstr ""
+
+#: includes/admin/class-admin-zones-page.php
+#: includes/admin/class-admin-warehouses-page.php
+msgid "Invalid payload"
+msgstr ""
+
+#: includes/routing/class-routing-route-optimizer.php
+#: includes/gis/class-gis-warehouse-manager.php
+msgid "Invalid warehouse coordinates."
+msgstr ""
+
+#: templates/admin-status.php
+msgid "JSON support"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Kilometers"
+msgstr ""
+
+#: includes/shipping/class-shipping-method.php
+msgid "Label shown to customers at checkout."
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-warehouses.php
+#: templates/admin-onboarding.php
+msgid "Latitude"
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-onboarding.php
+msgid "Leaflet CDN"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Light"
+msgstr ""
+
+#: includes/admin/class-admin-courier-page.php
+msgid "Link copied."
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Location required at checkout"
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-warehouses.php
+#: templates/admin-onboarding.php
+msgid "Longitude"
+msgstr ""
+
+#: includes/admin/class-admin-onboarding.php
+#: includes/gis/class-gis-warehouse-manager.php
+msgid "Main warehouse"
+msgstr ""
+
+#: templates/admin-warehouses.php
+msgid "Manage branches. Shipping uses the nearest warehouse that covers the customer."
+msgstr ""
+
+#: templates/admin-settings.php
+#: includes/admin/class-admin-settings-page.php
+#: includes/frontend/class-frontend-order-display.php
+msgid "Map"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Map height (px)"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Map services"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Map-based delivery for WooCommerce"
+msgstr ""
+
+#: includes/shipping/class-shipping-method.php
+msgid "Map-based delivery rates using warehouse distance (Haversine / fixed). Configure fees under GeoDelivery → Settings."
+msgstr ""
+
+#: includes/class-assets.php
+msgid "Marker moved — coordinates updated."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Mask phone on courier page"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Maximum fee (0 = none)"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Measurement unit"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Miles"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Minimal"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Minimum fee"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Mode"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Modern"
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-warehouses.php
+#: templates/admin-onboarding.php
+#: templates/admin-zones.php
+msgid "Name"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Needs attention"
+msgstr ""
+
+#: includes/admin/class-admin-warehouses-page.php
+msgid "New warehouse"
+msgstr ""
+
+#: includes/frontend/class-frontend-order-display.php
+msgid "No"
+msgstr ""
+
+#: templates/admin-courier.php
+msgid "No eligible orders found."
+msgstr ""
+
+#: templates/admin-order-location.php
+msgid "No map location was saved for this order."
+msgstr ""
+
+#: includes/routing/class-routing-route-optimizer.php
+msgid "No stops to optimize."
+msgstr ""
+
+#: includes/routing/class-routing-route-optimizer.php
+msgid "No valid stop coordinates."
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Normal"
+msgstr ""
+
+#: templates/admin-zones.php
+#: includes/admin/class-admin-zones-page.php
+msgid "Normal / allowed"
+msgstr ""
+
+#: templates/admin-status.php
+#: templates/admin-onboarding.php
+msgid "OK"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "OSRM"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "OSRM endpoint"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "OSRM road distance"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Open Courier planner"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Open Developer guide"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Open Tools"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Open Warehouses"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Open WooCommerce shipping zones"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Open Zones editor"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Open shipping zones"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Open zones"
+msgstr ""
+
+#: templates/admin-order-location.php
+msgid "OpenStreetMap"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "OpenStreetMap tiles by default. Use a self-hosted Nominatim endpoint for production geocoding."
+msgstr ""
+
+#: includes/admin/class-admin-courier-page.php
+msgid "Optimization failed."
+msgstr ""
+
+#: templates/admin-courier.php
+msgid "Optimize & create link"
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Optional custom message"
+msgstr ""
+
+#: templates/admin-courier.php
+msgid "Orders with saved delivery coordinates:"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "PHP"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "PHP version"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Packaged documentation"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Pending"
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-tools.php
+#: includes/admin/class-admin-settings-page.php
+msgid "Performance"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Pin your main warehouse on the map. Coordinates update automatically."
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Place a test order on Classic Checkout (Blocks is not supported yet)."
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Please choose a JSON file."
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Plugin cache cleared."
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Plugin enabled"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Plugin version"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Polygon / geofence (alias of zones only)"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Prefer GeoDelivery → Warehouses for multi-branch setup. Values here stay in sync with the first enabled warehouse."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Primary warehouse (legacy)"
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Priority"
+msgstr ""
+
+#: templates/admin-warehouses.php
+msgid "Priority (tie-break)"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "RTL mode"
+msgstr ""
+
+#: includes/admin/class-admin-help-page.php
+msgid "Release checklist"
+msgstr ""
+
+#: includes/admin/class-admin-blocks-notice.php
+msgid "Replace the Checkout block with the classic shortcode [woocommerce_checkout]."
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Require customers to confirm a map location"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Require location"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Require zone match"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Requires Classic Checkout. Use Help → Getting started if you see a Blocks warning."
+msgstr ""
+
+#: geodelivery-pro.php
+msgid "Requires PHP %1$s or higher. You are running %2$s."
+msgstr ""
+
+#: geodelivery-pro.php
+msgid "Requires WooCommerce %1$s or higher. You are running %2$s."
+msgstr ""
+
+#: geodelivery-pro.php
+msgid "Requires WordPress %1$s or higher. You are running %2$s."
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Response cache enabled"
+msgstr ""
+
+#: templates/admin-tools.php
+msgid "Rewrite rules flushed. Courier links should work now."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Road distance via OSRM-compatible API. Prefer a self-hosted instance for production; the public demo server is rate-limited."
+msgstr ""
+
+#: includes/admin/class-admin-courier-page.php
+msgid "Route ready."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Router endpoint"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Router provider"
+msgstr ""
+
+#: includes/admin/class-admin-settings-page.php
+msgid "Routing"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Routing (OSRM)"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Routing cache TTL (seconds)"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Run the Setup Wizard"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Save & continue"
+msgstr ""
+
+#: templates/admin-warehouses.php
+msgid "Save all"
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Save all zones"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Save settings"
+msgstr ""
+
+#: templates/admin-settings.php
+#: includes/admin/class-admin-settings-page.php
+msgid "Security"
+msgstr ""
+
+#: includes/admin/class-admin-courier-page.php
+msgid "Select at least one order."
+msgstr ""
+
+#: includes/admin/class-admin-courier-page.php
+msgid "Select at least two orders with map locations."
+msgstr ""
+
+#: includes/admin/class-admin-zones-page.php
+msgid "Select or draw a zone."
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Select orders with map locations → Optimize → copy the secure link."
+msgstr ""
+
+#: templates/admin-courier.php
+msgid "Select orders with map pins, optimize stop order, share a secure courier link."
+msgstr ""
+
+#: includes/admin/class-admin-courier-page.php
+msgid "Selected orders have no map locations."
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-onboarding.php
+msgid "Service radius (km)"
+msgstr ""
+
+#: templates/admin-warehouses.php
+msgid "Service radius (km, 0 = use global)"
+msgstr ""
+
+#: templates/partials/admin-nav.php
+#: includes/class-plugin.php
+#: includes/admin/class-admin-menu.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "Settings saved."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Settings tabs"
+msgstr ""
+
+#: includes/class-plugin.php
+msgid "Setup"
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-onboarding.php
+#: templates/partials/admin-nav.php
+#: includes/admin/class-admin-onboarding.php
+msgid "Setup Wizard"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Setup checklist"
+msgstr ""
+
+#: includes/admin/class-admin-onboarding.php
+msgid "Setup complete. Place a test order on classic checkout to verify the map and shipping rates."
+msgstr ""
+
+#: includes/admin/class-admin-onboarding.php
+msgid "Setup saved, but GeoDelivery Pro is not in a WooCommerce shipping zone yet."
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Setup wizard"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Setup wizard completed"
+msgstr ""
+
+#: includes/admin/class-admin-settings-page.php
+msgid "Shipping Rules"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Shipping method"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Shipping mode"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Shipping rules"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Show map on checkout"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Show partially hidden phone numbers on the public courier link (tap-to-call still works)."
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Skip wizard"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/admin/class-admin-onboarding.php
+msgid "Start setup"
+msgstr ""
+
+#: templates/admin-courier.php
+msgid "Start warehouse"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Status"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Step %1$d of %2$d — %3$s"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Store location"
+msgstr ""
+
+#: includes/admin/class-admin-help-page.php
+msgid "Store manager guide"
+msgstr ""
+
+#: templates/admin-zones.php
+#: includes/admin/class-admin-zones-page.php
+msgid "Surcharge"
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Surcharge amount"
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-status.php
+#: templates/admin-help.php
+#: templates/partials/admin-nav.php
+#: includes/class-plugin.php
+#: includes/admin/class-admin-menu.php
+msgid "System Status"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "System Status shows environment checks and the setup checklist."
+msgstr ""
+
+#: includes/shipping/class-shipping-method.php
+msgid "Tax status"
+msgstr ""
+
+#: includes/shipping/class-shipping-method.php
+msgid "Taxable"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Test checkout map on mobile"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Text domain:"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "The public page shows a route map, stop list, and OSM/Google/Waze links."
+msgstr ""
+
+#: includes/routing/class-routing-courier-route.php
+msgid "This courier link is invalid or has expired."
+msgstr ""
+
+#: templates/admin-settings.php
+#: templates/admin-onboarding.php
+msgid "Tile URL"
+msgstr ""
+
+#: includes/shipping/class-shipping-method.php
+msgid "Title"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Todo"
+msgstr ""
+
+#: includes/routing/class-routing-courier-route.php
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: templates/admin-help.php
+#: templates/partials/admin-nav.php
+#: templates/admin-tools.php
+#: includes/admin/class-admin-tools.php
+msgid "Tools"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Tools & status"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "Translations live in"
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Type"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "UI theme"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Uninstall cleanup"
+msgstr ""
+
+#: includes/gis/class-gis-zone-manager.php
+msgid "Untitled zone"
+msgstr ""
+
+#: templates/admin-warehouses.php
+msgid "Update selected"
+msgstr ""
+
+#: templates/admin-zones.php
+msgid "Use the map toolbar to draw a polygon or circle, then set properties and Save."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Use {s}, {z}, {x}, {y} placeholders. Respect tile provider usage policies."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Used when OSRM is unavailable. If 0, Haversine distance is used for pricing instead."
+msgstr ""
+
+#: includes/admin/class-admin-settings-page.php
+#: includes/gis/class-gis-warehouse-manager.php
+msgid "Warehouse"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "Warehouse coordinates set"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Warehouse map"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "Warehouse pin updated."
+msgstr ""
+
+#: templates/admin-order-location.php
+msgid "Warehouse:"
+msgstr ""
+
+#: templates/admin-status.php
+#: templates/admin-warehouses.php
+#: templates/partials/admin-nav.php
+#: includes/admin/class-admin-warehouses-page.php
+msgid "Warehouses"
+msgstr ""
+
+#: includes/admin/class-admin-warehouses-page.php
+msgid "Warehouses saved."
+msgstr ""
+
+#: templates/admin-order-location.php
+msgid "Waze"
+msgstr ""
+
+#: templates/admin-onboarding.php
+msgid "Wizard steps"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "WooCommerce"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "WooCommerce active"
+msgstr ""
+
+#: geodelivery-pro.php
+msgid "WooCommerce must be installed and active."
+msgstr ""
+
+#: templates/admin-status.php
+msgid "WordPress"
+msgstr ""
+
+#: templates/admin-status.php
+msgid "WordPress version"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Write debug logs (no sensitive data)"
+msgstr ""
+
+#: includes/frontend/class-frontend-order-display.php
+msgid "Yes"
+msgstr ""
+
+#: includes/class-security.php
+msgid "You do not have permission to manage GeoDelivery Pro."
+msgstr ""
+
+#: templates/partials/admin-nav.php
+#: includes/admin/class-admin-zones-page.php
+msgid "Zones"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Zones only (must match a zone)"
+msgstr ""
+
+#: includes/admin/class-admin-zones-page.php
+msgid "Zones saved."
+msgstr ""
+
+#: templates/admin-status.php
+msgid "cURL available"
+msgstr ""
+
+#: templates/admin-help.php
+msgid "pin warehouse, fees, zones, checkout options."
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "آدرس متنی یافت نشد؛ مختصات ذخیره می‌شود."
+msgstr ""
+
+#: templates/courier-route.php
+msgid "آدرس:"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "ابتدا روی نقشه یک نقطه انتخاب کنید."
+msgstr ""
+
+#: includes/class-assets.php
+msgid "ارسال به این موقعیت امکان‌پذیر است"
+msgstr ""
+
+#: includes/shipping/class-shipping-calculator.php
+msgid "ارسال به این موقعیت امکان‌پذیر نیست."
+msgstr ""
+
+#: includes/shipping/class-shipping-method.php
+msgid "ارسال هوشمند"
+msgstr ""
+
+#: templates/checkout-map.php
+msgid "الزامی"
+msgstr ""
+
+#: templates/courier-route.php
+msgid "انقضا: %s"
+msgstr ""
+
+#: templates/courier-route.php
+msgid "این لینک محرمانه است و پس از انقضا غیرفعال می‌شود. اطلاعات را با افراد غیرمجاز به اشتراک نگذارید."
+msgstr ""
+
+#: includes/shipping/class-shipping-calculator.php
+#: includes/class-assets.php
+msgid "این محدوده شامل هزینه ارسال اضافی است"
+msgstr ""
+
+#: templates/checkout-map.php
+msgid "تأیید موقعیت"
+msgstr ""
+
+#: templates/checkout-map.php
+msgid "تشخیص موقعیت من"
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "تعداد جستجو زیاد است. کمی صبر کنید."
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "تعداد درخواست‌ها زیاد است."
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "تعداد درخواست‌ها زیاد است. کمی صبر کنید."
+msgstr ""
+
+#: templates/courier-route.php
+msgid "تلفن:"
+msgstr ""
+
+#: templates/checkout-map.php
+msgid "جستجوی آدرس"
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+#: includes/class-assets.php
+msgid "جستجوی آدرس در دسترس نیست. روی نقشه کلیک کنید."
+msgstr ""
+
+#: templates/checkout-map.php
+msgid "جستجوی آدرس…"
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "حداقل ۳ کاراکتر وارد کنید."
+msgstr ""
+
+#: includes/class-assets.php
+msgid "خطایی رخ داد. لطفاً دوباره تلاش کنید."
+msgstr ""
+
+#: includes/class-assets.php
+msgid "در حال جستجو…"
+msgstr ""
+
+#: includes/shipping/class-shipping-method.php
+msgid "در حال حاضر امکان محاسبه ارسال برای این موقعیت وجود ندارد."
+msgstr ""
+
+#: includes/class-assets.php
+msgid "در حال دریافت موقعیت…"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "در حال ذخیره…"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "دسترسی به موقعیت رد شد یا ناموفق بود."
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "ذخیره موقعیت ممکن نشد."
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "لطفاً موقعیت دقیق تحویل را روی نقشه انتخاب و تأیید کنید."
+msgstr ""
+
+#: templates/checkout-map.php
+msgid "لطفاً موقعیت دقیق تحویل را روی نقشه انتخاب کنید"
+msgstr ""
+
+#: templates/courier-route.php
+msgid "مبدأ: %s"
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "مختصات نامعتبر است."
+msgstr ""
+
+#: templates/courier-route.php
+msgid "مختصات:"
+msgstr ""
+
+#: templates/order-location.php
+msgid "مختصات: %1$s، %2$s"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "مرورگر از موقعیت‌یابی پشتیبانی نمی‌کند."
+msgstr ""
+
+#: templates/courier-route.php
+msgid "مسیر پیک"
+msgstr ""
+
+#: templates/courier-route.php
+msgid "مسیر پیک — GeoDelivery Pro"
+msgstr ""
+
+#: templates/courier-route.php
+msgid "مشتری:"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "موقعیت انتخاب شد. تأیید کنید."
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "موقعیت تأیید شد."
+msgstr ""
+
+#: templates/checkout-map.php
+#: templates/order-location.php
+msgid "موقعیت تحویل"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "موقعیت جابه‌جا شد. لطفاً تأیید کنید."
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+#: includes/class-assets.php
+msgid "موقعیت ذخیره شد."
+msgstr ""
+
+#: includes/shipping/class-shipping-calculator.php
+#: includes/shipping/class-shipping-method.php
+#: includes/class-assets.php
+msgid "موقعیت شما خارج از محدوده ارسال است"
+msgstr ""
+
+#: includes/shipping/class-shipping-calculator.php
+#: includes/class-assets.php
+msgid "موقعیت شما شامل ارسال رایگان است"
+msgstr ""
+
+#: includes/class-assets.php
+msgid "می‌توانید موقعیت را ویرایش کنید."
+msgstr ""
+
+#: includes/class-assets.php
+msgid "نتیجه‌ای یافت نشد."
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "نشست امنیتی نامعتبر است."
+msgstr ""
+
+#: includes/frontend/class-frontend-checkout-map.php
+msgid "نشست امنیتی نامعتبر است. صفحه را رفرش کنید."
+msgstr ""
+
+#: templates/checkout-map.php
+msgid "نقشه انتخاب موقعیت تحویل"
+msgstr ""
+
+#: templates/courier-route.php
+msgid "نقشه مسیر"
+msgstr ""
+
+#: templates/checkout-map.php
+msgid "ویرایش موقعیت"
+msgstr ""
+
+#: includes/shipping/class-shipping-calculator.php
+msgid "پیکربندی انبار ناقص است. با فروشگاه تماس بگیرید."
+msgstr ""
+
+#: templates/courier-route.php
+msgid "یادداشت:"
+msgstr ""
+
+#: templates/courier-route.php
+msgid "≈ %d دقیقه"
+msgstr ""
+
+#: templates/courier-route.php
+msgid "≈ %s کیلومتر"
+msgstr ""
+
